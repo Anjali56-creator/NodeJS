@@ -1,0 +1,14 @@
+Meaning of version 
+"^5.3.0"
+First part:5
+Second Part:3
+Third part:0
+
+Third part is minor fixes
+second part is recommended bug fixes
+First part is major breaking update
+
+^ carat symbol it is used to automatically use the all version in recommended range
+e.g;
+5.3.0-->it can use 5.range to till last but lesser than 6
+
